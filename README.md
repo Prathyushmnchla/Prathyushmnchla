@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Prathyushmnchla
-- 👀
-- 🌱
+- 👀 Physics, ML, proof languages languages
+- 🌱 
 - 💞️
 
 <!---
